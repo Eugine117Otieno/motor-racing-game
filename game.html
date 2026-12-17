@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Motor Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏎️ MOTOR RACING</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="game.html">Play</a>
+        <a href="instructions.html">Instructions</a>
+    </nav>
+</header>
+
+<main class="game-container">
+
+    <div class="scoreboard">
+        <div>Score: <span id="score">0</span></div>
+        <div>Coins: <span id="coins">0</span></div>
+        <div>Speed: <span id="speed">1</span></div>
+        <div>Best: <span id="best">0</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+    <div class="controls">
+        <button id="leftBtn">⬅️ LEFT</button>
+        <button id="rightBtn">RIGHT ➡️</button>
+    </div>
+
+    <button id="startBtn" class="btn">START RACE</button>
+    <button id="restartBtn" class="btn">RESTART</button>
+
+    <p id="message">Press START RACE to begin!</p>
+
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>

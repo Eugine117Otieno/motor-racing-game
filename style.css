@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #061a40, #123c69, #0077b6);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #020617;
+    padding: 20px;
+}
+
+header h1 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #ffcc00;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff4500;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    margin: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: #102a43;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.game-container {
+    padding: 20px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+#gameCanvas {
+    background: #333;
+    border: 5px solid white;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+.controls {
+    margin: 15px;
+}
+
+.controls button {
+    padding: 15px 25px;
+    margin: 5px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.instructions {
+    padding: 40px 20px;
+}
+
+.instructions p {
+    margin: 20px;
+}
+
+footer {
+    padding: 20px;
+    background: #020617;
+}
+
+#message {
+    margin: 15px;
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+@media (max-width: 500px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    #gameCanvas {
+        width: 100%;
+    }
+}
